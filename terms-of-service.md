@@ -1,6 +1,6 @@
 # Terms and Conditions
 
-**Effective Date:** [Insert Date]
+**Effective Date: January 1 2026
 
 Welcome to **StoryWorks AI** ("StoryWorks AI", "we", "our", or "us"). These Terms and Conditions ("Terms") govern your access to and use of the StoryWorks AI mobile application, web application, and related services (collectively, the "Service").
 

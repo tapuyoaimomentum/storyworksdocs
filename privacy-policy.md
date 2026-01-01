@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** [Insert Date]
+**Effective Date:** January 1 2026
 
 StoryWorks AI ("we", "our", or "us") values your privacy. This Privacy Policy explains how we collect, use, and protect your information.
 
